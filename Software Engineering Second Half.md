@@ -1193,9 +1193,11 @@ Criterion -> Test requirement -> Test specification -> Test Case
 		- as there are different permutations of conditions that might influence program flow
 
 Coverage Measurement Formula:
+
 $$
 \frac{\text{lines of code covered by tests}}{\text{total lines of code}} \times 100
 $$
+
 - lines here mean statements
 
 Example test case:
@@ -1279,12 +1281,14 @@ void TruthLoop(int greatness) {
 - Number of linearly independent paths through the CFG
 
 Formula:
+
 $$
 \begin{gathered}
 M=E-N+2P \\
 \text{Cyclomatic Complexity}=\text{Edges}-\text{Nodes}+2(\text{Connected Components})
 \end{gathered}
 $$
+
 - `E` - Number of edges
 - `N` - Number of nodes
 - `P` - Number of connected components, **usually 1 for single CFG**
@@ -1301,9 +1305,11 @@ Examples calculation:
 - statement testing may not reveal all possible paths that the code
 
 Calculation:
+
 $$
 \text{Branch Coverage (\%)} = \frac{\text{Number of Branches Executed \& Tested}}{\text{Total Number of Branches}} \times 100\%
 $$
+
 - Numerator
 	- Coverage of the branch = *execute the test case* and count which of those branches were actually executed (albeit pass/fail)
 - Denominator
