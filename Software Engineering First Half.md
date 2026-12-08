@@ -1146,6 +1146,7 @@ Example Assessment:
 	- Difficult Programming language -> harder for programmers
 
 Calculate Degree of Influence (DI) and EF:
+
 $$
 \begin{gathered}
 DI_{EF}=\sum \text{Environmental Factor weights} \\
@@ -1175,6 +1176,7 @@ COCOMO (Constructive Cost Model) (*Effort estimation for whole project*)
 
 Effort Estimation using UCP (*for whole project*)
 - creator of UCP give range of **15 to 30 hours per UCP**
+
 $$
 UCP\times(15~to~30)
 $$
@@ -1184,9 +1186,11 @@ Estimate Task Duration (for *1 WBS task*)
 2. Estimate the *maximum time to perform* the task: **pessimistic duration (PD)**
 3. Estimate the **expected duration (ED)** needed to perform the task
 4. Calculate a weighted average of the most likely duration (D):
+
 $$
 D=\frac{(1\times OD)+(4\times ED)+(1\times PD)}{6}
 $$
+
 Example:
 - OD is 15, ED is 25, PD is 30
 	- D will be 145/6 = 24.1 hours
@@ -1246,11 +1250,13 @@ $$
 ### Effort Estimations
 
 Effort Estimation using UCP:
+
 $$
 UCP\times(15~\text{to}~30)
 $$
 
-Time Estimation for a WBS Task
+Time Estimation for a WBS Task:
+
 $$
 D=\frac{(1\times OD)+(4\times ED)+(1\times PD)}{6}
 $$
