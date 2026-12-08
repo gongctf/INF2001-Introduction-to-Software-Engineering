@@ -1306,9 +1306,9 @@ Examples calculation:
 
 Calculation:
 
-$$
+```math
 \text{Branch Coverage (\%)} = \frac{\text{Number of Branches Executed \& Tested}}{\text{Total Number of Branches}} \times 100\%
-$$
+```
 
 - Numerator
 	- Coverage of the branch = *execute the test case* and count which of those branches were actually executed (albeit pass/fail)
